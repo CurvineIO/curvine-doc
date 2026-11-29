@@ -13,7 +13,7 @@ Mergify is configured to automatically merge documentation PRs when all conditio
 **Conditions for auto-merge:**
 - Base branch: `main`
 - Has label: `documentation`
-- CI check `test-deploy` passes (build succeeds)
+- CI check `build` passes (the `build` job in `deploy-fumadocs.yml`)
 - At least 1 approval from reviewers
 - Title does not start with `WIP`
 - Not marked as draft
@@ -38,7 +38,7 @@ When a documentation PR is created without approval, Mergify will automatically 
 
 1. **Create PR**: Submit your documentation change
 2. **Auto-label**: Mergify adds `documentation` label automatically
-3. **CI Check**: GitHub Actions runs `test-deploy` (build test)
+3. **CI Check**: GitHub Actions runs the `build` job of `deploy-fumadocs.yml` (sync, typecheck, static build)
 4. **Review**: Maintainer reviews and approves
 5. **Auto-merge**: Mergify merges the PR when all conditions pass
 
