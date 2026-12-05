@@ -95,7 +95,7 @@ Curvine's metadata system will keep pushing forward in three areas:
 ## 📚 References
 
 1. https://mp.weixin.qq.com/s/zbBUQ4P53PPWQjOHQmw8uw
-2. https://hadoop.apache.org/docs/r3.4.0/hadoop-project-dist/hadoop-hdfs-rbf/HDFS%20RouterFederation.html
+2. https://hadoop.apache.org/docs/r3.4.0/hadoop-project-dist/hadoop-hdfs-rbf/HDFSRouterFederation.html
 
 ### 👇 Follow Us
 

@@ -1,6 +1,6 @@
 # Curvine Distributed Cache System User Guide
 
-[![Version](https://img.shields.io/badge/version-v1.0-blue.svg)](https://github.com/curvine/curvine)
+[![Version](https://img.shields.io/badge/version-v1.0-blue.svg)](https://github.com/CurvineIO/curvine)
 [![License](https://img.shields.io/badge/license-Apache%202.0-green.svg)](https://www.apache.org/licenses/LICENSE-2.0)
 [![Documentation](https://img.shields.io/badge/docs-latest-brightgreen.svg)](https://docs.curvine.io)
 
