@@ -94,7 +94,7 @@ Curvine 的元数据能力还会继续向前推进，重点包括三个方向：
 ## 📚 参考材料
 
 1. https://mp.weixin.qq.com/s/zbBUQ4P53PPWQjOHQmw8uw
-2. https://hadoop.apache.org/docs/r3.4.0/hadoop-project-dist/hadoop-hdfs-rbf/HDFS%20RouterFederation.html
+2. https://hadoop.apache.org/docs/r3.4.0/hadoop-project-dist/hadoop-hdfs-rbf/HDFSRouterFederation.html
 
 ### 👇 关注我们
 
