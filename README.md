@@ -1,4 +1,6 @@
 # Curvine Documents
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FCurvineIO%2Fcurvine-doc.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2FCurvineIO%2Fcurvine-doc?ref=badge_shield)
+
 
 ## Installation
 
@@ -16,3 +18,7 @@ GIT_USER=$YOUR_GITHUB_USERNAME DEPLOYMENT_BRANCH=main yarn deploy
 ```
 
 You can edit docs and preview in browser without restart server
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FCurvineIO%2Fcurvine-doc.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2FCurvineIO%2Fcurvine-doc?ref=badge_large)
