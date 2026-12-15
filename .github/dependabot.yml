@@ -1,0 +1,45 @@
+version: 2
+updates:
+  # Fumadocs / Next.js site. The root package.json is the retired Docusaurus
+  # setup and is not built, so it is not tracked here.
+  - package-ecosystem: "npm"
+    directory: "/site"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      fumadocs:
+        patterns:
+          - "fumadocs-*"
+          - "@fumadocs/*"
+        update-types:
+          - "minor"
+          - "patch"
+      next-react:
+        patterns:
+          - "next"
+          - "react"
+          - "react-dom"
+          - "@types/react"
+        update-types:
+          - "minor"
+          - "patch"
+      other:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
+    ignore:
+      # Major upgrades need a manual migration; security updates still apply.
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      actions:
+        patterns:
+          - "*"
