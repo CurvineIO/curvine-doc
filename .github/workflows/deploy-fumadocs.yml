@@ -44,11 +44,11 @@ jobs:
       run:
         working-directory: site
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22.x
           cache: npm
@@ -74,7 +74,7 @@ jobs:
           echo "pages: $(find out -name '*.html' | wc -l)"
           du -sh out
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: fumadocs-out
           path: site/out
@@ -92,7 +92,7 @@ jobs:
       || (github.event_name == 'workflow_dispatch' && inputs.deploy)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: fumadocs-out
           path: site-out
@@ -105,7 +105,7 @@ jobs:
             || { echo '::error::_next/static missing from the artifact'; exit 1; }
           echo "ok: $(find site-out -name '*.html' | wc -l) pages, .nojekyll present"
 
-      - uses: webfactory/ssh-agent@v0.9.0
+      - uses: webfactory/ssh-agent@v0.10.0
         with:
           ssh-private-key: ${{ secrets.GH_PAGES_DEPLOY }}
 
