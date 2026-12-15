@@ -1,14 +1,12 @@
 # Curvine Docs (Fumadocs)
 
 This directory contains the Fumadocs-based documentation site that replaces the
-legacy Docusaurus site. It is an **MVP**: all existing documentation and blog
-content is preserved, with the layouts and interactions of the official
-Fumadocs docs (`fuma-nama/fumadocs/apps/docs`), using Curvine's green palette.
+legacy Docusaurus site. The documentation and blog content is preserved,
+using Curvine's green palette.
 
-The legacy Docusaurus files (`/docs`, `/blog`, `/i18n`, `docusaurus.config.ts`,
-...) are left untouched so both sites can be compared side by side. Content is
-**generated** from them, so the source of truth stays the Markdown you already
-have.
+The repository-root `docs/`, `blog/`, `i18n/`, and `static/` directories are
+content sources. `site/content/` and `site/public/` are generated from them;
+the unused root-level Docusaurus package manifests and lockfiles have been removed.
 
 ## Getting started
 
@@ -33,18 +31,16 @@ npm run dev      # http://localhost:3000
 
 ## CI
 
-`.github/workflows/deploy-fumadocs.yml` is a second pipeline that runs beside
-the existing Docusaurus `deploy.yml`:
+`.github/workflows/deploy-fumadocs.yml` is the sole documentation pipeline:
 
-- **pull request** → `npm ci`, `sync`, `typecheck`, `build`, uploads `site/out`
-  as an artifact. Nothing is published, so both sites keep working.
-- **manual dispatch** (`workflow_dispatch` with `deploy: true`) → also publishes
-  `site/out` to `CurvineIO/curvineio.github.io` (branch `main`), the same target
-  as `yarn deploy`. It is manual on purpose: two pipelines writing one branch
-  would otherwise fight over the live site.
+- **pull request** → runs `npm ci`, `sync`, `typecheck`, and `build` from `site/`,
+  then uploads `site/out` as an artifact; nothing is published.
+- **push to `main`** → builds and publishes `site/out` to
+  `CurvineIO/curvineio.github.io` (branch `main`).
+- **manual dispatch** with `deploy: true` → builds and publishes on demand.
 
-To cut over after the review, make the deploy job run on `push` and delete
-`deploy.yml`.
+The workflow triggers on site and content changes, not on changes to this
+README alone.
 
 ## How the content migration works
 

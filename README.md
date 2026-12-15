@@ -1,24 +1,21 @@
 # Curvine Documents
+
 [![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FCurvineIO%2Fcurvine-doc.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2FCurvineIO%2Fcurvine-doc?ref=badge_shield)
 
+The documentation site is built with Fumadocs in [`site/`](site/). The repository-root `docs/`, `blog/`, `i18n/`, and `static/` directories are content sources; the old root-level Docusaurus application is no longer used.
 
-## Installation
+## Develop
 
-nodejs >= 9.2.0, use `nvm` to manage node version.  see https://nodejs.org/en/download
-
-## Build & Deploy
+Use Node.js 22:
 
 ```bash
-npm start -- --host 0.0.0.0 --port 3000
-#build i18n
-npm start -- --host 0.0.0.0 --port 3000 --locale zh-cn
-
-#deploy
-GIT_USER=$YOUR_GITHUB_USERNAME DEPLOYMENT_BRANCH=main yarn deploy
+cd site
+npm ci
+npm run dev  # http://localhost:3000
 ```
 
-You can edit docs and preview in browser without restart server
-
+To check the site locally, run `npm run sync`, `npm run typecheck`, and `npm run build` in `site/`. See [site/README.md](site/README.md) for details. Changes merged to `main` are deployed by `.github/workflows/deploy-fumadocs.yml`.
 
 ## License
+
 [![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FCurvineIO%2Fcurvine-doc.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2FCurvineIO%2Fcurvine-doc?ref=badge_large)
