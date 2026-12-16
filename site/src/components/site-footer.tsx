@@ -81,7 +81,7 @@ export function SiteFooter({ locale = 'en' }: { locale?: 'en' | 'zh-cn' }) {
               },
               {
                 label: 'Slack',
-                href: 'https://join.slack.com/t/curvineio/shared_invite/zt-4673r43cn-prajma_q5ZI3BUxuaY5kiQ',
+                href: 'https://inviter.co/cncf',
                 icon: 'slack',
               },
               { label: 'X', href: 'https://x.com/szbr8896', icon: 'x' },
@@ -112,7 +112,7 @@ export function SiteFooter({ locale = 'en' }: { locale?: 'en' | 'zh-cn' }) {
               { label: 'Discord', href: 'https://discord.com/invite/xfxMQKv3', icon: 'discord' },
               {
                 label: 'Slack',
-                href: 'https://join.slack.com/t/curvineio/shared_invite/zt-4673r43cn-prajma_q5ZI3BUxuaY5kiQ',
+                href: 'https://inviter.co/cncf',
                 icon: 'slack',
               },
               { label: 'X', href: 'https://x.com/szbr8896', icon: 'x' },
