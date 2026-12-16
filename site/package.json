@@ -14,9 +14,9 @@
     "generate": "fumadocs-mdx"
   },
   "dependencies": {
-    "@fumadocs/base-ui": "^16.17.5",
+    "@fumadocs/base-ui": "^16.20.4",
     "fumadocs-core": "^16.17.5",
-    "fumadocs-mdx": "^15.4.7",
+    "fumadocs-mdx": "^15.6.6",
     "lucide-react": "^1.59.0",
     "mermaid": "^12.2.0",
     "next": "^16.4.6",
